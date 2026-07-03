@@ -1,0 +1,12 @@
+[
+  {
+    "id": "2ea0bb52bdef",
+    "cashierId": "u1",
+    "cashierName": "Кассир 1",
+    "openedAt": "2026-07-03T11:53:10.938Z",
+    "closedAt": null,
+    "openingCash": 0,
+    "closingCash": null,
+    "status": "open"
+  }
+]

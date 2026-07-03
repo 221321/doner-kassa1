@@ -1,0 +1,9 @@
+{
+  "name": "doner-kassa",
+  "version": "1.0.0",
+  "description": "Касса для точки продажи Doner ET",
+  "main": "server.js",
+  "scripts": {
+    "start": "node seed.js && node server.js"
+  }
+}

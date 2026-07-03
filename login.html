@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doner ET — вход</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="login-wrap">
+  <div class="login-card">
+    <div class="login-logo">🌯 Doner ET</div>
+    <div class="login-sub">Касса</div>
+    <input id="username" type="text" placeholder="Логин" autocomplete="username">
+    <input id="password" type="password" placeholder="Пароль" autocomplete="current-password">
+    <button class="primary" style="width:100%" onclick="doLogin()">Войти</button>
+    <div id="err" class="error-text"></div>
+  </div>
+</div>
+<script>
+async function doLogin() {
+  const username = document.getElementById('username').value.trim();
+  const password = document.getElementById('password').value;
+  const errEl = document.getElementById('err');
+  errEl.textContent = '';
+  if (!username || !password) { errEl.textContent = 'Введите логин и пароль'; return; }
+  try {
+    const r = await fetch('/api/login', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ username, password })
+    });
+    const data = await r.json();
+    if (!r.ok) { errEl.textContent = data.error || 'Ошибка входа'; return; }
+    localStorage.setItem('donerkassa_user', JSON.stringify(data));
+    window.location.href = '/app.html';
+  } catch (e) {
+    errEl.textContent = 'Не удалось связаться с сервером';
+  }
+}
+document.getElementById('password').addEventListener('keydown', e => { if (e.key === 'Enter') doLogin(); });
+</script>
+</body>
+</html>

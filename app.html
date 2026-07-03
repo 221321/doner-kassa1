@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doner ET — касса</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="topbar no-print">
+  <div class="brand">🌯 Doner ET</div>
+  <div class="tabs" id="tabs"></div>
+  <div class="who">
+    <span id="whoName"></span>
+    <button class="link" onclick="logout()">Выйти</button>
+  </div>
+</div>
+
+<main id="main" class="no-print"></main>
+
+<div id="receiptOverlay" class="receipt-overlay" style="display:none">
+  <div class="receipt-paper" id="receiptPaper"></div>
+  <div class="no-print receipt-actions">
+    <button class="primary" onclick="window.print()">Печать чека</button>
+    <button class="secondary" onclick="closeReceipt()">Закрыть</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

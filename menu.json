@@ -1,0 +1,51 @@
+[
+  {
+    "id": "m1",
+    "name": "Донер классический",
+    "category": "Донер",
+    "price": 1500,
+    "active": true
+  },
+  {
+    "id": "m2",
+    "name": "Донер большой",
+    "category": "Донер",
+    "price": 1900,
+    "active": true
+  },
+  {
+    "id": "m3",
+    "name": "Лаваш с курицей",
+    "category": "Лаваш",
+    "price": 1400,
+    "active": true
+  },
+  {
+    "id": "m4",
+    "name": "Лаваш с говядиной",
+    "category": "Лаваш",
+    "price": 1600,
+    "active": true
+  },
+  {
+    "id": "m5",
+    "name": "Картофель фри",
+    "category": "Гарнир",
+    "price": 700,
+    "active": true
+  },
+  {
+    "id": "m6",
+    "name": "Кола 0.5",
+    "category": "Напитки",
+    "price": 400,
+    "active": true
+  },
+  {
+    "id": "m7",
+    "name": "Вода 0.5",
+    "category": "Напитки",
+    "price": 300,
+    "active": true
+  }
+]
